@@ -1,4 +1,4 @@
-val scalusVersion = "1.4.0"
+val scalusVersion = "1.5.0"
 val scalusPluginVersion = scalusVersion
 
 // Latest Scala 3 LTS version
